@@ -55,7 +55,7 @@ My personal site is self-hosted on Vercel, built with Next.js, Tailwind CSS, MDX
 
 [![Frances Coronel - Website](https://img.shields.io/badge/francescoronel.com-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://francescoronel.com)
 [![Frances Coronel - LinkedIn](https://img.shields.io/badge/-LinkedIn-0e76a8?style=for-the-badge&logo=Linkedin&logoColor=white)](https://linkedin.com/in/francescoronel)
-[![Frances Coronel - Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/francescoronel.com)
+[![Frances Coronel - Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/francescoronel.bsky.social)
 
 ## GitHub ReadME 📖
 
