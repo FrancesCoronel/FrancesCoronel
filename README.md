@@ -71,3 +71,9 @@ Proud to have my work published through GitHub's ReadME project.
 I'm the proud sponsor of the 👩🏽‍💻 emoji through [The Unicode Consortium](https://www.unicode.org/consortium/adopted-characters.html).
 
 <a href="https://www.unicode.org/consortium/adopted-characters.html#g1F469_1F3FD_200D_1F4BB"><img src="https://www.unicode.org/consortium/aacimg/badges/gold-1F469_1F3FD_200D_1F4BB.png" alt="Woman Technologist - Medium Skin Tone Emoji" width="150" /></a>
+
+## Stats 📊
+
+I ship code with Claude Code now, so this counts every public commit I have co-authored with Claude since my first one in February 2026. It updates daily.
+
+[![Claude co-authored commits](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrancesCoronel%2FFrancesCoronel%2Fmaster%2F.github%2Fbadges%2Fclaude-commits.json&style=for-the-badge)](https://github.com/search?q=author%3AFrancesCoronel+%22Co-Authored-By%3A+Claude%22&type=commits)
